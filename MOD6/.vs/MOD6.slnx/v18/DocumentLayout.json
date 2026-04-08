@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\KPL_MOD6_SE-48_04_103022400113_HAH\\MOD6\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{06FFD536-DDCA-4FB1-8E4B-5715EBF3AC55}|MOD6.csproj|d:\\kpl_mod6_se-48_04_103022400113_hah\\mod6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06FFD536-DDCA-4FB1-8E4B-5715EBF3AC55}|MOD6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{382B02AB-FCFF-78BD-BED9-895F5002AE27}|MOD6.csproj|d:\\kpl_mod6_se-48_04_103022400113_hah\\mod6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{382B02AB-FCFF-78BD-BED9-895F5002AE27}|MOD6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\KPL_MOD6_SE-48_04_103022400113_HAH\\MOD6\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-07T23:50:30.616Z",
               "EditorCaption": ""

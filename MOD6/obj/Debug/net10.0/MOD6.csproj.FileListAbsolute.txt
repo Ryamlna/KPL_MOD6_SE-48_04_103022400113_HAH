@@ -1,0 +1,5 @@
+D:\KPL_MOD6_SE-48_04_103022400113_HAH\MOD6\obj\Debug\net10.0\MOD6.GeneratedMSBuildEditorConfig.editorconfig
+D:\KPL_MOD6_SE-48_04_103022400113_HAH\MOD6\obj\Debug\net10.0\MOD6.AssemblyInfoInputs.cache
+D:\KPL_MOD6_SE-48_04_103022400113_HAH\MOD6\obj\Debug\net10.0\MOD6.AssemblyInfo.cs
+D:\KPL_MOD6_SE-48_04_103022400113_HAH\MOD6\obj\Debug\net10.0\MOD6.csproj.CoreCompileInputs.cache
+D:\KPL_MOD6_SE-48_04_103022400113_HAH\MOD6\obj\Debug\net10.0\MOD6.sourcelink.json

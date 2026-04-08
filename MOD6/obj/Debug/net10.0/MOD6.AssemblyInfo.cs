@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MOD6")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90120a22ca46d7ed925b168d7aca35e503a2bb3f")]
 [assembly: System.Reflection.AssemblyProductAttribute("MOD6")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MOD6")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
